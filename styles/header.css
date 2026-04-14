@@ -1,0 +1,39 @@
+.header{
+    background: #1D2F30;
+    position: fixed;
+    top:0;
+    width: 100%;
+    z-index: 10;
+}
+
+.header__container{ 
+    max-width: 1110px;
+    margin: 0 auto;  
+    padding: 18px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__btns{
+    display: flex;
+    align-items: center;
+    gap: 64px;
+}
+
+.header__btn {
+    stroke: #BAE249;
+}
+
+.header__btn:hover{
+    stroke: #91AC46;
+    transform: scale(1.1);
+}
+
+.header__btn:focus{
+    outline: 1px solid #83A440;
+}
+
+.header__btn:active{
+    stroke: #688B05;    
+}

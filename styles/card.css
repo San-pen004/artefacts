@@ -1,0 +1,138 @@
+.card{
+    outline: 1px solid #0B1919;   
+    /* margin: 0 26px 0 0; */
+    /*  потом будет 30 */
+    position: relative;
+    flex: 0 0 calc(25% - 30px);
+}
+
+.card__block-image{
+    width: 100%;
+    height: 180px;
+    /* background-color: aqua; 
+    /* background-image: url(/images/cvetok.svg); */
+    /* background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;  */
+    /* background: linear-gradient(to left top, blue, red );   */
+    /* background: url("/images/plant.png") center / 100% no-repeat;   */
+}
+
+.card__number{
+    color: #899D9D ;
+    font-family: "Cormorant";
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 100%;
+    border: 1px solid #899D9D; 
+    display: flex; 
+    justify-content: center;
+    align-items: baseline;
+    border-radius: 50%;
+    position: absolute;
+    top: 16px;
+    left: 16px;
+}
+
+.card__block-image_plant{
+    background: #0B1919 url("../images/plant.png") center / 100% no-repeat;
+
+}
+
+.card__block-image_flower{
+    background: #0B1919 url("../images/flower.png") center / 100% no-repeat;
+}
+
+.card__block-image_leaf{
+    background: #0B1919 url("../images/leaf.png") center / 100% no-repeat;
+}
+
+.card__block-image_wood{
+    background: #0B1919 url("../images/wood.png") center / 100% no-repeat;
+}
+
+.card__info{
+    margin: 16px 16px 24px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 313px;
+}
+.card__title{
+    color: #FFFFFF ;
+    font-family: "Cormorant";
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 150%;
+    margin: 0 0 8px 0;
+}
+.card__description{
+    color: #899D9D ;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    margin: 0 0 16px 0;
+
+}
+.card__link{
+    color: #BAE249 ;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    border: 1px solid #BAE249;
+    /* отступ от текста до квадрата(внутренний)*/
+    padding:10.5px 28.5px 10.5px 28.5px;
+    text-align: center;
+
+}
+
+.card__link:hover {
+    color: #0B1919;
+    background-color: #BAE249;
+}
+
+.card__link:focus {
+    outline: 1px solid #BAE249;
+}
+
+.card__link:active {
+    color: #0B1919;
+    background-color: #688B05;
+    border: 1px solid transparent;
+}
+
+.card__pagination{
+    color: #FFFFFF;
+    max-width: 1110px;
+    margin: 0 auto;
+    font-family: "Cormorant";
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 150%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 26px 0 0 0;
+    align-items: center;
+}
+
+.card__button{
+    height: 12px;
+    width: 25px;
+    fill: #899D9D;
+}
+
+.card__button:hover{
+    fill:#BAE249;
+}
+
+.card__button:focus{
+    outline: 1px solid #83A440;
+}
+
+.card__button:active{
+    fill: #688B05;
+}
+

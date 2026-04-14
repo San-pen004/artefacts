@@ -1,0 +1,53 @@
+.artifact__image{
+    width: 825px;
+    height: 493px;
+    background: #0B1919 url("../images/diferentplant.png") center / 100% no-repeat;
+}
+
+.artifact__info{
+    background-color: #BAE249;
+    max-width: 255px;
+    padding: 16px 16px 24px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.artifact__title{
+    color: #1D2F30 ;
+    font-family: "Cormorant";
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 150%;
+}
+
+.artifact__description{
+    color: #506829 ;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    margin: 0 0 30px 0; 
+}
+
+.artifact__link{
+    color: #0B1919 ;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 100%;   
+}
+
+.artifact__link:hover{
+    color: #688B05;
+    fill: #688B05;
+}
+
+.artifact__link:active{
+    color: #899D9D; 
+    fill: #899D9D;   
+}
+
+.artifact__link:focus{
+    outline: 1px solid #83A440;
+    padding: 2,5px 5px;
+}

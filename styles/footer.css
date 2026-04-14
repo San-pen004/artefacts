@@ -1,0 +1,43 @@
+.footer__link{
+    background: #0B1919;
+    color: #899D9D;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 18px 0;
+    
+}
+
+.footer__social svg{
+    fill: #899D9D;
+}
+
+.footer__social :hover{
+    fill: #BAE249;
+}
+
+.footer__social:focus{
+    fill: #899D9D; 
+    outline: 1px solid #83A440 ;
+ 
+}
+
+.footer__social:active{
+    fill: #688B05;
+}
+
+.footer__idks{
+    background: #1D2F30;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer__idk{
+    color: #899D9D;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 100%; 
+    padding: 3px 0;    
+}

@@ -1,0 +1,27 @@
+.support{
+    background: url("../images/bg-support.jpg") center / cover no-repeat;
+}
+
+.support__container{
+    max-width: 1110px;
+    margin: 0 auto;
+    padding: 60px 285px 60px 0;
+}
+
+.support__title{
+    color: #FFFFFF;
+    font-family: "Cormorant";
+    font-style: italic;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 100%;
+    margin: 0 0 16px 0;
+}    
+
+.support__description{
+    color: #FFFFFF ;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    margin: 0 0 24px 0;
+}

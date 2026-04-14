@@ -1,0 +1,29 @@
+.navigate{}
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 64px;
+}
+
+
+.menu__list{
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    display: flex;
+    align-items: center;
+}
+
+.menu__list:hover{
+    color:#BAE249 
+}
+
+.menu__list:active{
+    color: #688B05;
+}
+
+.menu__list:focus{
+    outline: 1px solid #83A440;   
+}

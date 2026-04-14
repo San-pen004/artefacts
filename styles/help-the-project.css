@@ -1,0 +1,46 @@
+.help-the-project{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 350px;
+}
+
+.help-the-project__input{
+    height: 45px;
+    padding: 0 0 0 16px;
+}
+
+.help-the-project__input:hover{
+    background-color: #899D9D; 
+}
+
+.help-the-project__input:active{
+    color: #0B1919;
+    background-color: #899D9D;
+}
+
+.help-the-project__input:focus{
+    outline: 1px solid #83A440;
+    padding: 3px;
+}
+
+.help-the-project__btn{
+    background-color: #BAE249;
+    height: 45px;
+    width: 145px;
+}
+
+.help-the-project__btn:hover{
+    color: #0B1919; 
+    background-color: #91AC46;  
+}
+
+.help-the-project__btn:active{
+    color: #0B1919;  
+    background-color: #688B05;  
+}
+
+.help-the-project__btn:focus{
+    outline: 1px solid #83A440;
+    padding: 3px;    
+}
